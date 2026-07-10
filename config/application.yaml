@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+loadBalancer:
+  strategy: round-robin
+  enableLogging: true
+  enableMetrics: true
+
+urls: ["http://localhost:8081", "http://localhost:8082", "http://localhost:8083"]
